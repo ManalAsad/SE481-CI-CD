@@ -9,6 +9,7 @@ RUN apt-get update && apt-get install -y \
     libxext6 \
     libx11-6 \
     libxxf86vm1 \
+    fontconfig fonts-dejavu \
     && rm -rf /var/lib/apt/lists/*
 # Set the working directory inside the container
 WORKDIR /app
