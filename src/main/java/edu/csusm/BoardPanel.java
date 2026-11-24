@@ -9,7 +9,7 @@ import java.awt.*;
  * @author Brendan Jones
  *
  */
-
+//This is a test comment to prove a push starts the build by itself
 public class BoardPanel extends JPanel {
 	
 	/**
