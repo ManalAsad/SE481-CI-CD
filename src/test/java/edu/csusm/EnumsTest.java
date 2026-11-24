@@ -13,7 +13,7 @@ public class EnumsTest {
 
     @Test
     public void tileTypeHasThreeValues() {
-        assertNotEquals(3, TileType.values().length);
+        assertEquals(3, TileType.values().length);
         assertNotNull(TileType.valueOf("Fruit"));
     }
 
