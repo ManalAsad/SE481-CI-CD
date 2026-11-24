@@ -13,6 +13,8 @@ import java.util.Random;
  *
  */
 
+
+// This is a test comment to prove a push starts the build by itself
 public class SnakeGame extends JFrame {
 		
 	/**
