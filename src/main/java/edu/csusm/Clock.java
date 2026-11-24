@@ -7,6 +7,7 @@ package edu.csusm;
  *
  */
 
+// This is a test comment
 public class Clock {
 	
 	/**
