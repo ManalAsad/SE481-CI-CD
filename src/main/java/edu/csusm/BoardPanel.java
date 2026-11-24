@@ -10,6 +10,8 @@ import java.awt.*;
  *
  */
 
+// This is test comment
+
 public class BoardPanel extends JPanel {
 	
 	/**
